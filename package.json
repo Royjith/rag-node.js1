@@ -1,0 +1,19 @@
+{
+  "name": "harness-node.js",
+  "version": "1.0.0",
+  "description": "Minimal Node app to test Harness CI without Docker",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest --runInBand"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.6.1",
+    "supertest": "^6.3.3"
+  }
+}
